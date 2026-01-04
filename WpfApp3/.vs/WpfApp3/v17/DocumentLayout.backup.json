@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vldmi\\source\\repos\\WpfApp3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A9399D4-2CCA-4237-82C7-86FEC22C8205}|WpfApp3\\WpfApp3.csproj|c:\\users\\vldmi\\source\\repos\\wpfapp3\\wpfapp3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A9399D4-2CCA-4237-82C7-86FEC22C8205}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A9399D4-2CCA-4237-82C7-86FEC22C8205}|WpfApp3\\WpfApp3.csproj|c:\\users\\vldmi\\source\\repos\\wpfapp3\\wpfapp3\\redact.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A9399D4-2CCA-4237-82C7-86FEC22C8205}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\redact.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A9399D4-2CCA-4237-82C7-86FEC22C8205}|WpfApp3\\WpfApp3.csproj|c:\\users\\vldmi\\source\\repos\\wpfapp3\\wpfapp3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A9399D4-2CCA-4237-82C7-86FEC22C8205}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A9399D4-2CCA-4237-82C7-86FEC22C8205}|WpfApp3\\WpfApp3.csproj|c:\\users\\vldmi\\source\\repos\\wpfapp3\\wpfapp3\\redact.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{2A9399D4-2CCA-4237-82C7-86FEC22C8205}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\redact.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A9399D4-2CCA-4237-82C7-86FEC22C8205}|WpfApp3\\WpfApp3.csproj|c:\\users\\vldmi\\source\\repos\\wpfapp3\\wpfapp3\\model\\phone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A9399D4-2CCA-4237-82C7-86FEC22C8205}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\model\\phone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Phone.cs",
+              "DocumentMoniker": "C:\\Users\\vldmi\\source\\repos\\WpfApp3\\WpfApp3\\model\\Phone.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\model\\Phone.cs",
+              "ToolTip": "C:\\Users\\vldmi\\source\\repos\\WpfApp3\\WpfApp3\\model\\Phone.cs",
+              "RelativeToolTip": "WpfApp3\\model\\Phone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T17:08:41.53Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "redact.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\vldmi\\source\\repos\\WpfApp3\\WpfApp3\\redact.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\redact.xaml.cs",
+              "ToolTip": "C:\\Users\\vldmi\\source\\repos\\WpfApp3\\WpfApp3\\redact.xaml.cs",
+              "RelativeToolTip": "WpfApp3\\redact.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:17:48.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\vldmi\\source\\repos\\WpfApp3\\WpfApp3\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\vldmi\\source\\repos\\WpfApp3\\WpfApp3\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp3\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAqwCgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T17:05:27.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\vldmi\\source\\repos\\WpfApp3\\WpfApp3\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp3\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\vldmi\\source\\repos\\WpfApp3\\WpfApp3\\MainWindow.xaml",
+              "RelativeToolTip": "WpfApp3\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-04T17:05:30.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "redact.xaml",
+              "DocumentMoniker": "C:\\Users\\vldmi\\source\\repos\\WpfApp3\\WpfApp3\\redact.xaml",
+              "RelativeDocumentMoniker": "WpfApp3\\redact.xaml",
+              "ToolTip": "C:\\Users\\vldmi\\source\\repos\\WpfApp3\\WpfApp3\\redact.xaml",
+              "RelativeToolTip": "WpfApp3\\redact.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-05T08:12:24.185Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
